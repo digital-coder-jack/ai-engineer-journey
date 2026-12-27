@@ -1,4 +1,5 @@
 # Comments and Escape Sequences
+
 print("Hello, World!")  # This is a comment
 print("This is a my first \"Python program\"\n Hey! My name is Jack.")
 
@@ -8,3 +9,5 @@ If you change it, I will be very angry.
 """
 
 print("I am an \'AI Engineer\' \nand I love hacking and building llm.")
+print("Hey! Rohan", 5, 7, sep="~", end="455\n")
+print("Hello, Rohan!")
