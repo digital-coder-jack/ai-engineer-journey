@@ -1,9 +1,9 @@
 # Variables and Data Types and Operators
 
-a = 5
-b = False
-c = "Jack"
-d = None
+a = 5 #Integer
+b = False #Boolean
+c = "Jack" #String
+d = None #None
 print(a, b, c, d)
 print("This is a type of", type(a), type(b), type(c), type(d))
 
