@@ -1,5 +1,9 @@
 # Calculator using Python
 
+'''
+Basic hard coded calculator using integers, strings, variables, arithmetic operators, and the print() function.
+'''
+
 a = 2
 b = 3
 print("The addition of", a, "+", b, "is", a + b) 
