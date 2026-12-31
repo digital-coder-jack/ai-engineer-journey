@@ -9,7 +9,7 @@ has_limit_left = remaining_limit > 0
 print("The number of total messages you have to sent", total_limit)
 print("The number of messages you sent in morning", morning_sent)
 print("The number of messages you sent in evening", evening_sent)
-print("The number of remaining message" remaining_limit)
+print("The number of remaining message", remaining_limit)
 print(has_limit_left)
 
 # Set is_logged_in = True, is_pro = False, and has_byok = True, combine them as can_use_deep_mode = is_logged_in and (is_pro or has_byok), and print both its value and type().
