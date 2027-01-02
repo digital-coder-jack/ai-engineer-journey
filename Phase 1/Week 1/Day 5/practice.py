@@ -1,4 +1,15 @@
-# Tensor has a daily free limit of 25 messages. A user sent 9 in the morning and 7 in the evening. Store these as int variables, calculate remaining_messages using + and -, store has_quota_left using >, and print both.
+'''
+Problem 1: Daily Free Message Quota Calculator
+Given:
+- Daily message limit = 25
+- Morning messages = 9
+- Evening messages = 7
+Your Tasks:
+1. Store all three values in suitable int variables.
+2. Use + and - operators to calculate remaining_messages.
+3. Use the comparison operator > to create a boolean variable has_quota_left.
+4. Print remaining_messages and has_quota_left.
+'''
 
 total_limit = 25
 morning_sent = 9
@@ -12,7 +23,18 @@ print("The number of messages you sent in evening", evening_sent)
 print("The number of remaining message", remaining_limit)
 print(has_limit_left)
 
-# Set is_logged_in = True, is_pro = False, and has_byok = True, combine them as can_use_deep_mode = is_logged_in and (is_pro or has_byok), and print both its value and type().
+'''
+Problem 2: Access Control Gatekeeper
+Given:
+is_logged_in = True
+is_pro = False
+has_byok = True
+Your Tasks:
+1. Create the three boolean variables.
+2. Use and and or operators to create can_use_deep_mode.
+3. Access is allowed only if the user is logged in and has either a Pro plan or their own API key (BYOK).
+4. Print can_use_deep_mode and its data type using type().
+'''
 
 is_logged_in = True
 is_pro = False
@@ -22,7 +44,16 @@ can_use_deep_mode = is_logged_in and (is_pro or has_byok)
 print(can_use_deep_mode)
 print(type(is_logged_in), type(is_pro), type(has_byok), type(can_use_deep_mode))
 
-# Tensor had 1,047 API requests today and saves a DB backup every 100 requests. Use // for completed_backups, % for pending_requests, and print both.
+'''
+Problem 3: API Usage & Server Load Check
+Given:
+total_requests = 1047
+requests_per_backup = 100
+Your Tasks:
+1. Use floor division (//) to calculate completed backups (completed_backups).
+2. Use modulus (%) to calculate remaining requests (pending_requests).
+3. Print both variables.
+'''
 
 total_api_request = 1047
 backup_intervel = 100
