@@ -1,15 +1,20 @@
 '''
-Question: 1
-Write a single print() statement (without using triple quotes """) that produces this exact output:
-> event: message
-> data: "Hello from Tensor"
-> A blank line
+Problem 1: Streaming Packet Formatter (Escape Sequences)
+Your Task:
+Write a single print() statement using escape sequences (\n) without using triple quotes (""") to produce exactly this output:
+event: message
+data: "Hello from Tensor"
 '''
 print("event:message\ndata: \"Hello From Tensor\"\n")
 
 '''
-Question: 2
-Store the Windows file path C:\tensor\new_models\test_v1\deepseek.gguf in a variable named model_path and print it so that the exact path is displayed on the screen without breaking due to escape sequences like \n or \t (no accidental new lines or tab spaces).
+Problem 2: Windows Local Model Path (Escape Sequences)
+Given path:
+C:\tensor\new_models\test_v1\deepseek.gguf
+Your Tasks:
+1. Store the exact path in a variable named model_path.
+2. Ensure \n and \t are not interpreted as escape sequences.
+3. Print model_path so the output matches the original path exactly.
 '''
 
 model_path = r"C:\tensor\new_models\test_v1\deepseek.gguf"
@@ -17,10 +22,16 @@ model_path = r"C:\tensor\new_models\test_v1\deepseek.gguf"
 print(model_path)
 
 '''
-Question: 3
-Fix the two bugs in the backend config below using comments:
-> Temporarily disable the old provider (nvidia) without deleting it so that groq is used instead.
-> Fix the syntax error caused by the explanation text (Main backup provider) on the second line.
+Problem 3: Buggy Backend Config Fix (Comments)
+Given code:
+provider = "nvidia"
+provider = "groq"  Main backup provider
+print(provider)
+Your Tasks:
+1. Use a single-line comment (#) to temporarily disable the old nvidia provider without deleting it.
+2. Add a comment to explain that groq is the main backup provider.
+3. Fix the syntax error using comments.
+4. Ensure the output is groq.
 '''
 
 # provider = "nvidia"
